@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import styles from "./page.module.css";
 import { stripe } from "@/lib/stripe";
@@ -21,29 +22,30 @@ export default async function Home() {
               Azure & Bloom
             </h2>
             <p className="text-neutral-600">
-              Discover the latest products at the best prices.
+              Bienvenido a nuestra tienda de productos de belleza y Swimsuits. 
+              Todos nuestros productos son amigables con el ambiente y apoyando al comercio local
             </p>
             <Button
              asChild 
              variant="default"
-             className="inline-flex items-center justify-center rounded-full px-6 py-3 bg-black text-white"
+             className="inline-flex items-center justify-center rounded-full px-6 py-3 bg-black text-white hover:text-blue"
              >
               <Link 
                 href="/products"
-                className="inline-flex items-center justify-center rounded-full px-6 py-3 color-white"
-              > Browse All Products
+                className="inline-flex items-center justify-center rounded-full px-6 py-3 color-white hover:text-blue"
+              > Ver Productos
               </Link>
             </Button>
           </div>
           <Image alt="Hero Image"
            width={450} 
            height={450} 
-           src={products.data[3].images[0]}
+           src={products.data[4].images[0]}
            />
         </div>
       </section>
       <section className="py-8">
-        <Carousel/>
+        <Carousel products={products.data}/>
       </section>
     </div>
   );
