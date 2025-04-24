@@ -3,7 +3,7 @@
 import Link from "next/link"
 import { ShoppingCartIcon, Bars3Icon, XMarkIcon  } from "@heroicons/react/24/outline"
 import { useCartStore } from "@/store/cart-store"
-import { use, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { Button } from "./ui/button";
 
 export const Navbar = () => {

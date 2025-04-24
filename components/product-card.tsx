@@ -3,7 +3,7 @@ import Stripe from "stripe";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-var numeral = require("numeral");
+import numeral from "numeral";
 
 interface Props{
     product: Stripe.Product;

@@ -4,7 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { useCartStore } from "@/store/cart-store";
 import Link from "next/link";
 import { checkoutAction } from "@/app/checkout/chekout-action";
-var numeral = require("numeral");
+import numeral from 'numeral';
 
 
 export default function CheckoutPage() {
