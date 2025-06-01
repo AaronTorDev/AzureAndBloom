@@ -27,6 +27,8 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
+    "@react-three/drei": "^10.1.2",
+    "@react-three/fiber": "^9.1.2",
     "@types/node": "^20",
     "@types/numeral": "^2.0.5",
     "@types/react": "^19",
@@ -35,6 +37,7 @@
     "eslint-config-next": "15.3.0",
     "numeral": "^2.0.6",
     "tailwindcss-animate": "^1.0.7",
+    "three": "^0.177.0",
     "typescript": "^5"
   }
 }
