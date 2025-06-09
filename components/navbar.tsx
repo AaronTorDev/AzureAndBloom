@@ -44,7 +44,7 @@ export const Navbar = () => {
                     <Link href="/checkout" className="text-paleta hover:text-paletaaaa">
                     Pago
                     </Link>
-                    <Link href="female.html" className="text-paleta hover:text-paletaaaa">
+                    <Link href=" https://3c15-2800-860-71be-7e37-a47e-95fb-7312-11f5.ngrok-free.app" className="text-paleta hover:text-paletaaaa">
                     Modelo
                     </Link>
                 </div>
@@ -91,7 +91,7 @@ export const Navbar = () => {
                             <Link href="/checkout" className="block text-paleta hover:text-paletaaaa">
                                 Pago
                             </Link>
-                            <Link href="female.html" className="block text-paleta hover:text-paletaaaa">
+                            <Link href=" https://3c15-2800-860-71be-7e37-a47e-95fb-7312-11f5.ngrok-free.app" className="block text-paleta hover:text-paletaaaa">
                                 Modelo
                             </Link>
                         </li>
