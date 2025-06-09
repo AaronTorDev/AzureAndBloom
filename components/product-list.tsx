@@ -51,7 +51,7 @@ export const ProductList = ({ products, exclude } : Props) => {
                 {filteredProduct.map((product, key) =>{
                     return(
                         <li key={key}>
-                            <ProductCard product={product} exclude ='zulema' />
+                            <ProductCard product={product} />
                         </li>
                     )
                 })}
