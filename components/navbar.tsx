@@ -83,6 +83,9 @@ export const Navbar = () => {
                             <Link href="/products" className="block text-paleta hover:text-paletaaaa">
                                 Productos
                             </Link>
+                            <Link href="/Artesanos" className="block text-paleta hover:text-paletaaaa">
+                                Artesanales
+                            </Link>
                         </li>
                         <li>
                             <Link href="/checkout" className="block text-paleta hover:text-paletaaaa">
