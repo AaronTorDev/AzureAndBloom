@@ -14,7 +14,7 @@ export default async function ProductPage({
     const plainProduct = JSON.parse(JSON.stringify(product))
 
     return(
-        <ProductDetail product={plainProduct} />
+        <ProductDetail product={plainProduct}/>
     )
 
 }
