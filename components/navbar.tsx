@@ -25,12 +25,6 @@ export const Navbar = () => {
         };
     }, []);
 
-      const [navOpen, setNavOpen] = useState(true);
-
-      const toggleNav = () => {
-         setNavOpen(!navOpen);
-        };
-
     return (
         <nav className="sticky top-0 z-50 bg-nopaleta shadow">
             <div className="container mx-auto flex justify-between items-center px-4 py-4" suppressHydrationWarning>

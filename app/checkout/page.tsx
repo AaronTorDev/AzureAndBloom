@@ -5,7 +5,6 @@ import { useCartStore } from "@/store/cart-store";
 import Link from "next/link";
 import { checkoutAction } from "@/app/checkout/chekout-action";
 import numeral from 'numeral';
-import { Span } from "next/dist/trace";
 
 
 export default function CheckoutPage() {

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { Navbar } from "@/components/navbar";
-import { useState } from "react";
 export const metadata: Metadata = {
   title: "Azure & Bloom",
   description: "Tienda de productos de belleza y Swimsuits",

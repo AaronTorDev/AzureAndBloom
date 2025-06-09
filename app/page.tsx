@@ -19,7 +19,8 @@ export default async function Home() {
           <div suppressHydrationWarning className="max-w-md space-y-0">
             <h2 className="text-3xl text-paletaa font-bold tracking-tight md:text-4xl hover:text-paleta">
               <span>
-                <img
+                <Image
+                  suppressHydrationWarning
                   src="azureb.png"
                   alt="storelogo"
                   className="ml-10 h-60 w-60 rounded-full  hover:scale-105 transition-transform duration-300"
