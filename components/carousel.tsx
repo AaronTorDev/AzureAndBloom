@@ -29,9 +29,9 @@ export const Carousel = ({ products }: Props) => {
 
 
     return(
-        <Card className="relative overflow-hidden rounded-lg shadow-md border-gray-300">
+        <Card className="relative overflow-hidden rounded-lg shadow-md border-paletaaa bg-nopaleta">
             {currentProduct.images && currentProduct.images[0] && (
-                <div className="relative h-80 w-full">
+                <div suppressHydrationWarning className="relative h-80 w-full">
                     <Image 
                     alt={currentProduct.name} 
                     src={currentProduct.images[0]} 
@@ -41,12 +41,12 @@ export const Carousel = ({ products }: Props) => {
                     />
                 </div>
             )}
-            <CardContent className="absolute inset-0 flex flex-col items-center justify-center bg-black bg-opacity-50">
-                <CardTitle className="text-3xl font-bold text-white mb-2">{currentProduct.name}</CardTitle>
+            <CardContent className="border-radius">
+                <CardTitle className="text-l font-bold text-paletaa text-center mb-1">{currentProduct.name}</CardTitle>
                 {price && price.unit_amount && 
-                <p className="text-xl text-white mb-4"> 
+                <p className="text-s text-paletaa mb-1 text-center"> 
                     ₡ { (price.unit_amount / 100).toFixed(2)}
-                     </p>}-
+                     </p>}
             </CardContent>
         </Card>
     );

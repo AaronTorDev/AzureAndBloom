@@ -6,26 +6,36 @@ import { useState } from "react";
 
 interface Props{
     products: Stripe.Product[];
-
+    exclude: string;
 }
 
-export const ProductList = ({ products } : Props) => {
+
+export const ProductList = ({ products, exclude } : Props) => {
     const [searchTerm, setSearchTerm] = useState<string>("");
     
     const filteredProduct = products.filter((product) => {
         const term = searchTerm.toLowerCase();
         const nameMatch = product.name.toLowerCase().includes(term);
-        const descriptionMatch = product.description 
+        const descriptionMatch = product.description
         ? product.description.toLowerCase().includes(term) 
         : false;
-
+        // Exclude products based on the exclude prop
+        if (
+            exclude &&
+            product.description &&
+            product.description.toLowerCase().includes(exclude.toLowerCase())
+        ) {
+            return false; // Exclude this product
+        }
+        
+        
         return nameMatch || descriptionMatch;
     })
 
     return (
-        <div>
+        <div suppressHydrationWarning>
             {""}
-            <div className="mb-6 flex justify-center">
+            <div suppressHydrationWarning className="mb-6 flex justify-center">
                 <input 
                 type="text" 
                 value={searchTerm}
@@ -33,7 +43,7 @@ export const ProductList = ({ products } : Props) => {
                     setSearchTerm(e.target.value);
                 }}
                 placeholder="Buscar productos..." 
-                className="w-full max-w-md rounded border border-gray-300 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full max-w-md rounded border border-paletaaaaa px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
             </div>
 
@@ -41,7 +51,7 @@ export const ProductList = ({ products } : Props) => {
                 {filteredProduct.map((product, key) =>{
                     return(
                         <li key={key}>
-                            <ProductCard product={product} />
+                            <ProductCard product={product} exclude ='zulema' />
                         </li>
                     )
                 })}

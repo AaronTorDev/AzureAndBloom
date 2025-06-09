@@ -23,6 +23,11 @@ export const checkoutAction = async(formData: FormData):Promise<void> => {
             payment_method_types: ["card", "paypal"],
             line_items,
             mode: "payment",
+            shipping_options: [
+                {
+                    shipping_rate: 'shr_1RY7iXDWApD4qAEnKpohexSW', // ID de tu tarifa de envío en Stripe
+                },
+            ],
             success_url: `${process.env.NEXT_PUBLIC_BASE_URL}/success`,
             cancel_url: `${process.env.NEXT_PUBLIC_BASE_URL}/checkout`,
         });

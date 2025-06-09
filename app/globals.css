@@ -83,6 +83,12 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
+  --paleta: oklch(0.337 0.073 266.95);
+  --paletaa: oklch(0.476 0.027 228.29);
+  --paletaaa: oklch(0.621 0.042 146.20);
+  --paletaaaa: oklch(0.720 0.047 147.09);
+  --paletaaaaa: oklch(0.841 0.033 124.55);
+  --nopaleta: oklch(0.973 0.010 140.52)
 }
 
 .dark {
@@ -118,6 +124,12 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(0.269 0 0);
   --sidebar-ring: oklch(0.439 0 0);
+  --paleta: oklch(0.337 0.073 266.95);
+  --paletaa: oklch(0.476 0.027 228.29);
+  --paletaaa: oklch(0.621 0.042 146.20);
+  --paletaaaa: oklch(0.720 0.047 147.09);
+  --paletaaaaa: oklch(0.841 0.033 124.55);
+  --nopaleta: oklch(0.973 0.010 140.52);
 }
 
 @theme inline {
@@ -157,6 +169,12 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --color-paleta: var(--paleta);
+  --color-paletaa: var(--paletaa);
+  --color-paletaaa: var(--paletaaa);
+  --color-paletaaaa: var(--paletaaaa);
+  --color-paletaaaaa: var(--paletaaaaa);
+  --color-nopaleta: var(--nopaleta);
 }
 
 @layer base {

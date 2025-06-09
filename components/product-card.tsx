@@ -13,9 +13,9 @@ export const ProductCard = ({ product }: Props) => {
     const price = product.default_price as Stripe.Price;
     return (
         <Link href= {`products/${product.id}`} className="block h-full">
-            <Card className="group hover:shadow-lg transition duration-300 py-0 h-full flex flex-col border-gray-300 gap-0">
+            <Card className="group hover:shadow-lg transition duration-300 py-0 h-full flex flex-col border-paletaaaaa gap-0 bg-nopaleta">
                 {product.images && product.images[0] && (
-                    <div className="relative h-60 w-full">
+                    <div suppressHydrationWarning className="relative h-70 w-full">
                         <Image
                             alt={product.name}
                             src={product.images[0]}
@@ -27,21 +27,18 @@ export const ProductCard = ({ product }: Props) => {
                 )}
                 <CardHeader className="p-4">
                     {" "}
-                    <CardTitle className="text-xl font-bold text-gray-800">
+                    <CardTitle className="text-l text-center font-semibold text-paletaa">
                         {product.name}
                     </CardTitle>
-                    <CardContent className="p-4 flex-grow flex flex-col justify-between">
-                        {product.description && (
-                            <p className="text-gray-600 text-sm mb-2">{product.description}</p>
-                        )}
+                    <CardContent className="p-4 flex-grow flex flex-col text-center justify-between">
 
                         {price && price.unit_amount && (
-                            <p className="text-lg font-semibold text-gray-900">
+                            <p className="text-md font-bold text-paleta">
                                 ₡ {numeral((price.unit_amount / 100)).format("0,0.00")}
                             </p>
                         )}
 
-                        <Button className="mt-4 bg-black text-white">
+                        <Button className="mt-4 bg-paletaa text-white">
                             Ver Detalles
                         </Button>
                     </CardContent>
