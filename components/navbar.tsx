@@ -44,7 +44,7 @@ export const Navbar = () => {
                     <Link href="/checkout" className="text-paleta hover:text-paletaaaa">
                     Pago
                     </Link>
-                    <Link href="/model" className="text-paleta hover:text-paletaaaa">
+                    <Link href="female.html" className="text-paleta hover:text-paletaaaa">
                     Modelo
                     </Link>
                 </div>
@@ -91,7 +91,7 @@ export const Navbar = () => {
                             <Link href="/checkout" className="block text-paleta hover:text-paletaaaa">
                                 Pago
                             </Link>
-                            <Link href="/model" className="block text-paleta hover:text-paletaaaa">
+                            <Link href="female.html" className="block text-paleta hover:text-paletaaaa">
                                 Modelo
                             </Link>
                         </li>
