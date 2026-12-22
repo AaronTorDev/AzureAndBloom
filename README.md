@@ -50,5 +50,45 @@ public/models/          # Skinned mesh assets for the mannequin
 
 ### Prerequisites
 
-- ![Node.js](
+- ![Node.js](https://img.shields.io/badge/-Node.js_20+-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+- A Stripe account with products/prices configured and a shipping rate created
+
+### Environment Variables
+
+Create a `.env.local` file:
+
+```bash
+STRIPE_SECRET_KEY=sk_test_...               # Used by lib/stripe.ts
+NEXT_PUBLIC_BASE_URL=http://localhost:3000   # Used for checkout success/cancel URLs
+```
+
+> [!NOTE]
+> The checkout action references a hardcoded Stripe shipping rate ID (`shr_...`) in `app/checkout/checkout-action.ts` — update it to match your own Stripe shipping rate.
+
+### Install & Run
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000.
+
+## Scripts
+
+| Command | Description |
+| :--- | :--- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Production build |
+| `npm start` | Start the production server |
+| `npm run lint` | Run ESLint |
+
+## Architecture
+
+The catalog and checkout run server-side through the Stripe SDK, while cart state, the carousel, and the Three.js mannequin run client-side.
+
+## Deployment
+
+Deploy on ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel) and set `STRIPE_SECRET_KEY` and `NEXT_PUBLIC_BASE_URL` in the project environment variables.
+
 
